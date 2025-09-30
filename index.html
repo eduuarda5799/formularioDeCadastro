@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalhe conosco</title>
+</head>
+<body>
+    <h2>Formulario de cadastro</h2>
+    <form>
+        <fieldset>
+            <legend>Dados Pessoais</legend>
+            <label for="nome">Nome:</label>
+              <input type="text" name="nome"><br><br>
+            <label for="Endereço">Endereço:</label>
+              <input type="text" name="Endereço"><br><br>
+            <label for="Cidade">Cidade:</label>
+              <input type="text" name="Cidade"><br><br>
+        <div class="Estado">
+         <label for="Estado">Estado:</label>
+            <select name="Estado">
+                <option>Sao Paulo</option>
+                <option>Rio de Janeiro</option>
+                <option>Minas Gerais</option>
+            </select>
+        </div>
+        </fieldset>
+        <fieldset>
+            <legend>Dados Proficionais</legend>Natureza do Cargo:<br>
+            <input type="radio" name="Cargo" value="gerencia">Gerencia
+            <input type="radio" name="Cargo" value="financeiro">Financeiro
+            <input type="radio" name="Cargo" value="recepçao">Recepçao
+            <input type="radio" name="Cargo" value="administrativo">Administrativo
+            <input type="radio" name="Cargo" value="juridico">juridico <br><br>
+            Área de Interesse:<br>
+            <input type="checkbox" name="area" value="computaçao">Computação
+            <input type="checkbox" name="area" value="biologia">Biologia
+            <input type="checkbox" name="area" value="meio ambiente">Meio Ambiente
+            <input type="checkbox" name="area" value="engenharia">Engenharia
+            <input type="checkbox" name="area" value="historia">Historia
+        </fieldset>
+        <fieldset>
+           <legend>Mais informações</legend> 
+           <textarea name="mensagem" rows="5" cols="40"></textarea>
+           <legend>Mini curriculo:</legend>
+        </fieldset>
+        <br>
+        <button type="submit">Enviar</button>
+        <button type="reset">Limpar</button>
+    </form>
+    
+</body>
+</html>
